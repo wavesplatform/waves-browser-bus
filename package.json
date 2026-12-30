@@ -1,6 +1,6 @@
 {
   "name": "@waves/waves-browser-bus",
-  "version": "0.2.8",
+  "version": "0.2.9",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "repository": {
@@ -12,12 +12,12 @@
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
-    "esbuild": "^0.28.0",
-    "jest": "^30.4.2",
-    "jest-environment-jsdom": "^30.4.1",
-    "ts-jest": "^29.4.11",
+    "esbuild": "^0.28.2",
+    "jest": "^30.5.2",
+    "jest-environment-jsdom": "^30.5.2",
+    "ts-jest": "^29.4.16",
     "typescript": "^6.0.3",
-    "vite": "^8.0.16"
+    "vite": "^8.4.6"
   },
   "files": [
     "dist"
@@ -53,11 +53,12 @@
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
-    "@types/node": "^25.9.2"
+    "@types/node": "^26.6.12"
   },
   "overrides": {
-    "glob": "^13.0.6",
+    "glob": "^15.0.20",
     "jsdom": "^29.1.1",
-    "test-exclude": "^7.0.1"
+    "minimatch": "^11.0.31",
+    "@types/jsdom": "^30.0.0"
   }
 }
